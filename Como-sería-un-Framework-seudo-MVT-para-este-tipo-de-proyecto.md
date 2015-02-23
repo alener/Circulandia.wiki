@@ -13,9 +13,7 @@ III.La lógica cómo principio organizador de toda la información del framework
 
 
 
-1. En base a los principios constitutivos crear instancias particulares u  objetos de estas generalidades. Estos principios constitutivos serían los modelos 
-
-En este caso particular, los principios constitutivos no están pensados para ser modelos generales, habría que "ordenarlos" un poco más, perdiendo tal vez algunas aristas creativas muy importantes. Estos objetos podrían ser personajes, pero también escenarios u otros tipos de objeto narrativo
+1. En base a los principios constitutivos crear instancias particulares u  objetos de estas generalidades. Estos principios constitutivos serían los modelos. En este caso particular, los principios constitutivos no están pensados para ser modelos generales, habría que "ordenarlos" un poco más, perdiendo tal vez algunas aristas creativas muy importantes. Estos objetos podrían ser personajes, pero también escenarios u otros tipos de objeto narrativo
 
 
 
@@ -46,4 +44,4 @@ En este caso particular, los principios constitutivos no están pensados para se
 
 
 
-8.Cómo entra el testing en uno u otro lado? Bueno, es algo que falta pensar y probar bastante todavía, aunque para el caso de circulandia, al no tener un lenguaje ejecutable, no sería posible hacer un paralelismo.....salvo que se logrará hacer de esta un lenguaje ejecutable, dado su nivel de abstracción. 
+8. Cómo entra el testing en uno u otro lado? Bueno, es algo que falta pensar y probar bastante todavía, aunque para el caso de circulandia, al no tener un lenguaje ejecutable, no sería posible hacer un paralelismo.....salvo que se logrará hacer de esta un lenguaje ejecutable, dado su nivel de abstracción. 
